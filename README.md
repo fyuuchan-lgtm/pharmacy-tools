@@ -24,11 +24,11 @@
 
 ## 研修動画
 
-- **生成AIを、薬剤師の力に**（3分00秒）  
+- **生成AIを、薬剤師の力に**（MUSEバージョン　3分00秒）  
   [AI-Guidance-MUSE.mp4](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/AI-Guidance-MUSE.mp4)
-- **生成AIの安全な使い方**（4分23秒）  
+- **生成AIの安全な使い方**（ChatGPTバージョン　4分23秒）  
   [AI-Guidance-Codex.mp4](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/AI-Guidance-Codex.mp4)
-- **病院薬剤師のための生成AI活用ガイダンス**（3分15秒）  
+- **病院薬剤師のための生成AI活用ガイダンス**（MUSE→ChatGPT3分15秒）  
   [GenAI-Pharmacy-MUSE-GPT.mp4](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/GenAI-Pharmacy-MUSE-GPT.mp4)
 - **OTC類似薬の一部保険外療養（医師向け研修）**（5分30秒）  
   [OTC-Similar-Medicines.mp4](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/OTC-Similar-Medicines.mp4)

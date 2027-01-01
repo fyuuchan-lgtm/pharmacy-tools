@@ -59,11 +59,3 @@
 非公表の数量はゼロを意味しません。比較時には対象期間、地域、数量単位、データの更新日を確認してください。医薬品の採用や処方変更の最終判断は、最新の公式情報と各施設の状況を確認したうえで、医師・薬剤師などの専門職が行ってください。
 
 **[ダウンロード一覧を開く](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/latest)**
-
-## ファイルの整合性の確認
-
-保存先で PowerShell を開き、次の例のファイル名をダウンロードした ZIP または MP4 に置き換えて実行します。表示されたハッシュ値を、同じリリースの [SHA256SUMS](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/SHA256SUMS) にある該当行と照合してください。
-
-```powershell
-Get-FileHash -Algorithm SHA256 .\RegionalFormularyComparison-1.2-win-x64.zip
-```

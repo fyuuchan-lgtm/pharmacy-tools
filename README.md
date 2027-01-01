@@ -1,6 +1,6 @@
 # ヤクピタのご案内・研修動画・薬剤比較アプリ
 
-ヤクピタのユーザーガイド、研修動画4本、Windows 11（x64）用の薬剤比較アプリ2本をご案内します。動画とアプリはファイル名をクリックまたはタップして個別にダウンロードできます。動画はパソコンやスマートフォンの MP4 対応プレーヤーで再生できます。
+ヤクピタのユーザーガイド、研修動画4本、Windows 11（x64）用の薬剤比較アプリ2本をご案内します。動画やアプリは、それぞれのリンクから個別にダウンロードできます。動画はパソコンやスマートフォンの MP4 対応プレーヤーで再生できます。
 
 ## [ヤクピタのユーザーガイドを開く](https://fyuuchan-lgtm.github.io/GX_handy_GE_VER2/user-guide/yakupita-user-guide.html)
 
@@ -21,17 +21,17 @@
 
 ## 薬剤比較アプリ
 
-### 地域フォーミュラリ使用量比較 VER1.2
+### 地域フォーミュラリ使用量比較 Ver.1.2
 
 地域ごとの使用量、製品内訳、出荷状況を比較し、PDF・Excel に保存できます。
 
-[RegionalFormularyComparison-1.2-win-x64.zip](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/RegionalFormularyComparison-1.2-win-x64.zip)
+[地域フォーミュラリ使用量比較をダウンロード（ZIP）](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2027.01.01/Chiiki-Formulary_Ver1.2_Windows.zip)
 
-### 後発品選定システム 1.0.5
+### 後発品選定システム Ver.1.0.5
 
 商品名・成分名で検索し、通年と最新3か月のデータを比較できます。
 
-[GenericComparison-1.0.5-win-x64.zip](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2026.12.30/GenericComparison-1.0.5-win-x64.zip)
+[後発品選定システムをダウンロード（ZIP）](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/download/v2027.01.01/Kouhatsuhin-Sentei_Ver1.0.5_Windows.zip)
 
 ### 両アプリに共通する利用条件
 
@@ -40,9 +40,9 @@
 ## アプリの起動方法
 
 1. ダウンロードした ZIP を右クリックし、**すべて展開**を選びます。
-2. 展開したフォルダーを開き、次の実行ファイルをダブルクリックします。実行ファイルだけを移動せず、フォルダー一式を同じ場所に保ってください。
-   - 地域フォーミュラリ使用量比較は `RegionalFormularyComparison\RegionalFormularyComparison.exe`
-   - 後発品選定システムは `GenericComparison\GenericComparison.exe`
+2. 展開先でアプリ名のフォルダーを開き、同じ名前の実行ファイルをダブルクリックします。実行ファイルだけを移動せず、フォルダー一式を同じ場所に保ってください。
+   - `地域フォーミュラリ使用量比較\地域フォーミュラリ使用量比較.exe`
+   - `後発品選定システム\後発品選定システム.exe`
 3. 公式データの確認が終わったら、商品名または成分名を検索します。地域フォーミュラリ使用量比較では、地域を選んで比較する品目を追加し、集計します。
 
 詳しい手順は各フォルダーの「はじめに.txt」、同梱ソフトウェアのライセンスは `licenses` フォルダーで確認できます。
@@ -51,4 +51,4 @@
 
 非公表の数量はゼロを意味しません。比較時には対象期間、地域、数量単位、データの更新日を確認してください。医薬品の採用や処方変更の最終判断は、最新の公式情報と各施設の状況を確認したうえで、医師・薬剤師などの専門職が行ってください。
 
-**[ダウンロード一覧を開く](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases/latest)**
+**[アプリ・研修動画のリリース一覧を開く](https://github.com/fyuuchan-lgtm/pharmacy-tools/releases)**
